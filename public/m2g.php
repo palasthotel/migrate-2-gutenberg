@@ -8,7 +8,7 @@ use Palasthotel\WordPress\MigrateToGutenberg\Store\MigrationsDatabase;
  * Plugin Name: Migrate 2 Gutenberg
  * Plugin URI: https://github.com/palasthotel/migrate-2-gutenberg
  * Description: Migrate pre Gutenberg contents to Gutenberg blocks
- * Version: 0.1.3
+ * Version: 0.2.0
  * Author: Palasthotel <rezeption@palasthotel.de> (in person: Edward Bock)
  * Author URI: http://www.palasthotel.de
  * Requires at least: 5.0
